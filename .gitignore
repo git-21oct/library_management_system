@@ -1,0 +1,17 @@
+# Local database files & backups
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+
+# Environment & credentials
+.env
+*.local
+config.ini
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
